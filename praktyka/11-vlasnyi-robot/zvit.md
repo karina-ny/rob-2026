@@ -22,7 +22,7 @@
 
 
 ## Крок 3
-У конфігурації `white_robot.json` використано робота з ColorSensor, UltrasonicSensor та GyroSensor 
+У конфігурації `white_robot.json` використано робота з ColorSensor, UltrasonicSensor та GyroSensor. Датчик кольору розміщено спереду робота для розпізнавання синього куба як цілі.
 
 
 ## Крок 4. Перевірка після змін та висновок
