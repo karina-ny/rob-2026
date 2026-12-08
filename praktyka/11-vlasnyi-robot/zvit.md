@@ -18,3 +18,7 @@
 | 15,2 | 73.0 |
 | 21,2 | 52.2 |
 Прогноз відношення: ~0.72 · виміряне: 0.72
+
+
+## Крок 3
+У конфігурації `white_robot.json` використано робота з ColorSensor (IN1), UltrasonicSensor (IN2) та GyroSensor (IN3) 
