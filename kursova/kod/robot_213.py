@@ -20,7 +20,7 @@ start_time = 0.0
 last_diag = 0.0
 desired_heading = 0.0
 
-# --- Ускладнення № 3: сильний шум датчика + фільтрація ---
+# Ускладнення № 3
 raw_v_history = []
 smooth_v_history = []
 rgb_history = []
@@ -67,7 +67,7 @@ def read_filtered_rgb():
     return rs[mid], gs[mid], bs[mid]
 
 
-# --- Місія № 2: ціль — синій куб #0facf0ff -> RGB (15, 172, 240) ---
+# Місія № 2
 def is_blue():
     global last_diag
 
@@ -102,7 +102,7 @@ def check_blue_burst(attempts=6, delay=0.02):
     return False
 
 
-# --- Середовище № 1: прямі коридори та повороти ---
+# Середовище № 1
 def get_distance():
     values = []
     for _ in range(2):
